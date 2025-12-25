@@ -1,5 +1,5 @@
 import { useContext, useState } from "react";
-import Scanner from "../../components/Scanner";
+import Scanner from "../../components/ScannerCopy";
 import api from "../../api/axios";
 import { addDistribution } from "../../api/distributions";
 import { UserContext } from "../../context/UserContext";
