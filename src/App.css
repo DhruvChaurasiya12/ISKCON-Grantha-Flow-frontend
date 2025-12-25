@@ -1,0 +1,5 @@
+.glass-input {
+  @apply w-full bg-white/5 backdrop-blur text-white px-12 py-3
+         rounded-xl border border-white/20 
+         focus:border-indigo-400 outline-none;
+}
