@@ -159,6 +159,30 @@ export default function Signup() {
               </div>
             </div>
 
+            {/* 🔹 BANK QR UPLOAD */}
+            <div className="space-y-2 md:col-span-2">
+              <label className="block text-sm font-medium text-gray-700">
+                Upload Bank QR Code
+              </label>
+              <div className="relative">
+                <Image
+                  className="absolute left-3 top-2.5 text-gray-400"
+                  size={20}
+                />
+                <input
+                  type="file"
+                  accept="image/*"
+                  className="w-full pl-10 pr-4 py-2 border border-purple-300 rounded-lg 
+                  focus:ring-2 focus:ring-purple-500 focus:border-purple-500 outline-none text-gray-900"
+                  onChange={(e) => update("bank_qr", e.target.files[0])}
+                  required
+                />
+              </div>
+              <p className="text-xs text-gray-500">
+                Please upload your bank payment QR code (PNG/JPG)
+              </p>
+            </div>
+
             {/* Temple ID */}
             <div className="space-y-2">
               <label className="block text-sm font-medium text-gray-700">
@@ -229,29 +253,6 @@ export default function Signup() {
                       required
                     />
                   </div>
-                </div>
-                {/* 🔹 BANK QR UPLOAD */}
-                <div className="space-y-2 md:col-span-2">
-                  <label className="block text-sm font-medium text-gray-700">
-                    Upload Bank QR Code
-                  </label>
-                  <div className="relative">
-                    <Image
-                      className="absolute left-3 top-2.5 text-gray-400"
-                      size={20}
-                    />
-                    <input
-                      type="file"
-                      accept="image/*"
-                      className="w-full pl-10 pr-4 py-2 border border-purple-300 rounded-lg 
-                  focus:ring-2 focus:ring-purple-500 focus:border-purple-500 outline-none text-gray-900"
-                      onChange={(e) => update("bank_qr", e.target.files[0])}
-                      required
-                    />
-                  </div>
-                  <p className="text-xs text-gray-500">
-                    Please upload your bank payment QR code (PNG/JPG)
-                  </p>
                 </div>
               </>
             )}
